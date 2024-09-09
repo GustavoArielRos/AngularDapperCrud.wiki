@@ -1,0 +1,39 @@
+# Componentes
+
+* eu crio o componente no terminal
+* páginas também podem ser consideradas componentes
+
+* criando o componente chamado home dentro da página pages
+
+![image](https://github.com/user-attachments/assets/51fa8304-ccb2-43f1-9531-c187a6c9417c)
+
+![image](https://github.com/user-attachments/assets/b832b47b-0bf2-49f7-81fe-7ab499fe2948)
+
+* é necessári oimporta os módulos e componentes dentro do componentes que iremos utilizar
+
+* criando arquivo de service para se comunicar com a api
+* ai nós injetamos esse serviço nos serviços que precisam da comunicação
+
+![image](https://github.com/user-attachments/assets/99996980-49ca-4d1d-92b7-c1b69602c77f)
+
+![image](https://github.com/user-attachments/assets/acc37aaf-7d7d-4f85-8fb2-1e045f237665)
+
+
+* criando o environments
+
+![image](https://github.com/user-attachments/assets/6dde8a0b-9733-49d5-bcf0-3f45f10fa384)
+
+* o environment segura a variável que possui a URL de API
+* é a varíavel de ambiente
+
+* quando a vários serviços a gente usa a variável de ambiente para não ficar instanciando ela toda hora, porém nesse caso a apenas um serviço
+* poderia haver variáveis de ambiente dierentes para acessar diferentes ambientes como o  de homologação , desenvolvimento e etc
+* a url que é gerada na web api nós usamos ela e colocamos no enviroment
+
+* precisamos trabalhar com HTTP CLIENT , para isso temos que prover ele no app.config.ts
+
+
+
+
+
+
