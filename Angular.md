@@ -56,3 +56,37 @@
 ## home.componentes.html
 
 * as variáveis criadas na lógica do componente podem ser usadas no html do componente
+
+# Componente Cadastro
+
+* essa é a página que vai chamar o componente de formulário
+
+## cadastro.component.html
+
+## cadastro.component.ts
+
+# Componente formulario
+
+* ele vai estar dentro da pasta componentes
+
+## formulario.component.html
+
+## formulario.component.ts
+
+
+
+# app.routes.ts
+
+* é o arquivo de rotas
+* cada objeto significa uma rota
+* path é o caminho para acessar a rota
+* component é o componente onde o path nós leva
+
+# app.componente.html
+
+* html mãe, todas as pages passam nela
+* colocamos nela o router para podermos acessar as  páginas
+
+
+
+
