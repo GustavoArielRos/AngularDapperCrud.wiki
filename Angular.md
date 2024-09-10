@@ -55,3 +55,4 @@
 
 ## home.componentes.html
 
+* as variáveis criadas na lógica do componente podem ser usadas no html do componente
