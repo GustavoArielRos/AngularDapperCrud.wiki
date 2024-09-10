@@ -47,3 +47,10 @@
 
 * recebe os dados do Usuário e filtra eles
 
+# Componente Home
+
+## home.components.ts
+
+* ele tem que receber o service
+
+
