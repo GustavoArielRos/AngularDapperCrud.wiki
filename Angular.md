@@ -33,7 +33,17 @@
 * precisamos trabalhar com HTTP CLIENT , para isso temos que prover ele no app.config.ts
 
 
+## usuarioservicets
 
+# Models
 
+* ambos são objetos
 
+## Responsets
+
+* recebe os dados dando um "filtramento" neles
+
+## Usuariots
+
+* recebe os dados do Usuário e filtra eles
 
