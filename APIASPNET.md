@@ -9,3 +9,6 @@
 # UsuarioService
 
 * 54:25
+
+# IUsuarioInterface
+
