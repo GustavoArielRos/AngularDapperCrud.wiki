@@ -87,6 +87,11 @@
 * html mãe, todas as pages passam nela
 * colocamos nela o router para podermos acessar as  páginas
 
+# componente Editar
 
+* ele vai ser uma página de edição
 
+## editar.component.ts
+
+## editar.component.html
 
