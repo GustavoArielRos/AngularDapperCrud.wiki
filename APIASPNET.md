@@ -5,3 +5,7 @@
 # Program.cs
 
 * aqui vamos criar a politicagem para permitir o que queremos
+
+# UsuarioService
+
+* 54:25
