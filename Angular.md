@@ -30,7 +30,18 @@
 * precisamos trabalhar com HTTP CLIENT , para isso temos que prover ele no app.config.ts
 
 
-## usuarioservicets
+# Services
+
+* é aqui de fato que se tem o contato com a web api
+* cada método aqui chama um método da webAPI
+
+## usuario.service
+
+![image](https://github.com/user-attachments/assets/d7c1bcd0-6ec1-45d5-abb1-cfa20ec55219)
+
+![image](https://github.com/user-attachments/assets/98d101a0-3c24-46f7-94f1-1f8c706bf619)
+
+
 
 # Models
 
