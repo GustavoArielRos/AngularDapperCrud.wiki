@@ -95,3 +95,6 @@
 
 ## editar.component.html
 
+# componente detalhes
+
+
